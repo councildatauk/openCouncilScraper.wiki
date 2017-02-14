@@ -25,7 +25,8 @@ These hold xpath queries and grab the raw data (manual not working at the mo but
 * niScrapeDisplayElectionDay
 Draw the table you need to check the data is right (electionday stuff doesn't work yet - need to match scraped wards to existing wards), allows you to edit it and POST it off to...
 
-###insert.php (or niInsert.php) inserts the data into the database (NI files being for Northern Ireland with different parties)
+###insert.php (or niInsert.php)
+Inserts the data into the database (NI files being for Northern Ireland with different parties)
 
 ##Non-essential Bits
 ###defection.php
