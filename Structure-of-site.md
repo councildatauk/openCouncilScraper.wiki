@@ -18,7 +18,7 @@ Main scrape function and holds lots of include files:
 * newryScrape.php
 * antrimScrape.php
 * manualScrape.php
-These hold xpath queries and grab the raw data (manual not working at the mo but should allow manual updates to database)
+These hold xpath queries and grab the raw data (manual not working at the mo but should at some stage allow manual updates to database)
 * scrapeDisplay.php
 * niScrapeDisplay
 * scrapeDisplayElectionDay
