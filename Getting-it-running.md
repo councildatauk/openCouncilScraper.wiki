@@ -2,6 +2,6 @@
 
 ###Database was originally mySQL MariaDB
 
-###Passwords go in databaseConnection.inc
+###Your database connection details go in databaseConnection.inc
 
 ###Password for log.php is located in verify.php (currently 'dalek')
