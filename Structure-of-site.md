@@ -19,8 +19,7 @@ Main scrape function and holds lots of include files:
 *antrimScrape.php
 *manualScrape.php
 These hold xpath queries and grab the raw data (manual not working at the mo but should allow manual updates to database)
- 
-###scrapeDisplay.php (and niScrapeDisplay, scrapeDisplayElectionDay and niScrapeDisplayElectionDay)
+*scrapeDisplay.php (and niScrapeDisplay, scrapeDisplayElectionDay and niScrapeDisplayElectionDay)
 Draw the table you need to check the data is right, allows you to edit it and POST it off to...
 ###insert.php (or niInsert.php) inserts the data into the database
 
