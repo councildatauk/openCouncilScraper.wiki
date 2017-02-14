@@ -11,17 +11,20 @@ Checks it's correct and forwards to...
 Lists councils and offers links to scrape page (with option manual, auto or election day (latter pending))
 ###scrape.php
 Main scrape function and holds lots of include files:
-*databaseConnection.php
-*normalScrape.php
-*loopScrape.php
-*crawlScrape.php
-*newryScrape.php
-*antrimScrape.php
-*manualScrape.php
+* databaseConnection.php
+* normalScrape.php
+* loopScrape.php
+* crawlScrape.php
+* newryScrape.php
+* antrimScrape.php
+* manualScrape.php
 These hold xpath queries and grab the raw data (manual not working at the mo but should allow manual updates to database)
-*scrapeDisplay.php (and niScrapeDisplay, scrapeDisplayElectionDay and niScrapeDisplayElectionDay)
-Draw the table you need to check the data is right, allows you to edit it and POST it off to...
-###insert.php (or niInsert.php) inserts the data into the database
+* scrapeDisplay.php
+* niScrapeDisplay
+* scrapeDisplayElectionDay
+* niScrapeDisplayElectionDay
+Draw the table you need to check the data is right (electionday stuff doesn't work yet - need to match scraped wards to existing wards), allows you to edit it and POST it off to...
+###insert.php (or niInsert.php) inserts the data into the database (NI files being for Northern Ireland with different parties)
 
 ##Non-essential Bits
 ###defection.php
