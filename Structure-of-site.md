@@ -8,7 +8,7 @@ Checks it's correct and forwards to...
 
 ##Main Scripts
 ###processing.php
-Lists councils and offers links to scrape page (with option manual, auto or election day (latter pending))
+Lists councils and offers links to scrape page (with options: manual, auto or election day (electionDay is pending)
 ###scrape.php
 Main scrape function and holds lots of include files:
 * databaseConnection.php
