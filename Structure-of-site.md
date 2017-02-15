@@ -8,20 +8,23 @@ Checks it's correct and forwards to...
 
 ##Main Scripts
 ###processing.php (or niprocessing.php for Northern Ireland)
-Lists councils and offers links to scrape page (with options: manual, auto or election day (electionDay is pending)
+Lists councils and offers links to scrape page (3 scrape links: manual, auto or election day (electionDay is pending)
+
 ###scrape.php
-Main scrape function and holds lots of include files:
+Main scrape function. Holds the following include files:
 * databaseConnection.php
+
 * normalScrape.php
 * loopScrape.php
 * crawlScrape.php
 * newryScrape.php
 * antrimScrape.php
 * manualScrape.php
-These hold xpath queries and grab the raw data (manual not working at the mo but should at some stage allow manual updates to database)
+These 6 files hold xpath queries and grab the raw data (manual not working at the mo but should at some stage allow manual updates to database)
+
 * scrapeDisplay.php
 * scrapeDisplayElectionDay
-Draw the table you need to check the data is right (electionday doesn't work yet - need to match scraped wards to existing wards), allows you to edit it and POST it off to...
+These 2 draw the table you need to check the data is right (electionday doesn't work yet - need to match scraped wards to existing wards). Allows you to edit data and POST it off to...
 
 ###insert.php
 Inserts the data into the database
