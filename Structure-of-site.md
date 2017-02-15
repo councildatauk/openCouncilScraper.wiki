@@ -18,7 +18,7 @@ Main scrape function. Holds the following include files:
 * crawlScrape.php
 * newryScrape.php
 * antrimScrape.php
-These 5 files hold xpath queries and grab the raw data (manual not working at the mo but should at some stage allow manual updates to database)
+These 5 files hold xpath queries and grab the raw data. If no scraper output at all, a pre-filled table with existing data is presented for manual editing.
 * scrapeDisplay.php
 * scrapeDisplayElectionDay
 These 2 draw the table you need to check the data is right (electionday doesn't work yet - need to match scraped wards to existing wards). Allows you to edit data and POST it off to...
