@@ -7,7 +7,7 @@ Accepts the password (dalek)
 Checks it's correct and forwards to...
 
 ##Main Scripts
-###processing.php
+###processing.php (or niprocessing.php for Northern Ireland)
 Lists councils and offers links to scrape page (with options: manual, auto or election day (electionDay is pending)
 ###scrape.php
 Main scrape function and holds lots of include files:
@@ -20,13 +20,11 @@ Main scrape function and holds lots of include files:
 * manualScrape.php
 These hold xpath queries and grab the raw data (manual not working at the mo but should at some stage allow manual updates to database)
 * scrapeDisplay.php
-* niScrapeDisplay
 * scrapeDisplayElectionDay
-* niScrapeDisplayElectionDay
-Draw the table you need to check the data is right (electionday stuff doesn't work yet - need to match scraped wards to existing wards), allows you to edit it and POST it off to...
+Draw the table you need to check the data is right (electionday doesn't work yet - need to match scraped wards to existing wards), allows you to edit it and POST it off to...
 
-###insert.php (or niInsert.php)
-Inserts the data into the database (NI files being for Northern Ireland with different parties)
+###insert.php
+Inserts the data into the database
 
 ##Non-essential Bits
 ###defection.php
