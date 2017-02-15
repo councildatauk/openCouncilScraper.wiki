@@ -13,15 +13,12 @@ Lists councils and offers links to scrape page (3 scrape links: manual, auto or 
 ###scrape.php
 Main scrape function. Holds the following include files:
 * databaseConnection.php
-
 * normalScrape.php
 * loopScrape.php
 * crawlScrape.php
 * newryScrape.php
 * antrimScrape.php
-* manualScrape.php
-These 6 files hold xpath queries and grab the raw data (manual not working at the mo but should at some stage allow manual updates to database)
-
+These 5 files hold xpath queries and grab the raw data (manual not working at the mo but should at some stage allow manual updates to database)
 * scrapeDisplay.php
 * scrapeDisplayElectionDay
 These 2 draw the table you need to check the data is right (electionday doesn't work yet - need to match scraped wards to existing wards). Allows you to edit data and POST it off to...
